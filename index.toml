@@ -1,0 +1,126 @@
+hash-format = "sha256"
+
+[[files]]
+file = "mods/angelica.pw.toml"
+hash = "db26984a535339270dd5dae3a926e4832ff4583866d3a9b9270a621fd23ed1fd"
+metafile = true
+
+[[files]]
+file = "mods/applecore.pw.toml"
+hash = "a5836f08783eccabdf1f9fb42b5270b2cdd23dd8c1effba2ad6748da2b706f2d"
+metafile = true
+
+[[files]]
+file = "mods/better-ping-display.pw.toml"
+hash = "27f968f3e42a06c7a1f664a794eb3c4e646ba1b06c424467191dfb016eeb04a7"
+metafile = true
+
+[[files]]
+file = "mods/biomes-o-plenty.pw.toml"
+hash = "ad0d8412898c36d5dea25e42733516a1800c97100b70c6a7c638e5246a6e118a"
+metafile = true
+
+[[files]]
+file = "mods/codechickencore-unofficial.pw.toml"
+hash = "d9d106128976c5f9972ae5354ede9a3e94368d0c488be6ea6a4ca2c4d4674daa"
+metafile = true
+
+[[files]]
+file = "mods/computercraft.pw.toml"
+hash = "a6d69db5937964e1b895382deb25b9dcd500cf48e78debf3a5b279556a6d7f24"
+metafile = true
+
+[[files]]
+file = "mods/controlling.pw.toml"
+hash = "2d8979b5daa642fbc61126aa3dd68387e6e8cbaef875a8aa9d9a470b7f8fe698"
+metafile = true
+
+[[files]]
+file = "mods/cosmetic-armor-reworked.pw.toml"
+hash = "a979cfe0c5da4983086182892d7e4ffebddbdf053d3e531482c92a8340e8dace"
+metafile = true
+
+[[files]]
+file = "mods/crafttweaker.pw.toml"
+hash = "bf52436734de014ef98d387f42c00622fdbe5e6e526e41787909abda33383c70"
+metafile = true
+
+[[files]]
+file = "mods/etfuturum.pw.toml"
+hash = "7f6853742df5c59331d608433324225bf8f5e78a6d5c21a6b1cf0ba3a9ba2229"
+metafile = true
+
+[[files]]
+file = "mods/euphoria-patches.pw.toml"
+hash = "49daea641d7157e19041ffe608ad7ee6ce0861b413577c9f550c6169dc1513ee"
+metafile = true
+
+[[files]]
+file = "mods/gtnhlib.pw.toml"
+hash = "bb20fae1d0b96b314742c7d98c92963184144e096daabbd818b9bbbd2e7a8596"
+metafile = true
+
+[[files]]
+file = "mods/inventory-tweaks.pw.toml"
+hash = "61744ee5386e2a558cc599cb04a1f9f5938c4aba72260614c67ff746c753668b"
+metafile = true
+
+[[files]]
+file = "mods/morpheus.pw.toml"
+hash = "35a7ab035b8194036d2b4ebefc2ec5cd6dfc8913aab9eb984cf54df39df26d1d"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "c849632fd2348967eb369eaecd93f65de371cd9110650f828f995a4929166ae3"
+metafile = true
+
+[[files]]
+file = "mods/netherportalfix.pw.toml"
+hash = "8d3060a92228264b9fda7216ece3965f1e2faa63ee3c33e9a26cbe2ce42adf81"
+metafile = true
+
+[[files]]
+file = "mods/notenoughitems-gtnh.pw.toml"
+hash = "9ac48f77ff4a4ee5c3940c6796c7aab0ab1c47485dca53670c6be974c42b18b5"
+metafile = true
+
+[[files]]
+file = "mods/ntm-space.pw.toml"
+hash = "4bbd8c3e0333c1317a8c5743431352b384721f9dde1bd3dead7b3c599f4306e6"
+metafile = true
+
+[[files]]
+file = "mods/shader-fixer.pw.toml"
+hash = "7e6728a0b51f00f781937d5f226e577da99102ed8ca17018bbd95be44e04987e"
+metafile = true
+
+[[files]]
+file = "mods/skinport.pw.toml"
+hash = "79993b195eb166cd8a454a0d1e45403afd1119bf906d9a78c2616d0423d5356f"
+metafile = true
+
+[[files]]
+file = "mods/sound-physics-legacy.pw.toml"
+hash = "2da43e9c90d6f564600091c77d4db7d5b1bbf67db0a4c30598239423e42e86d9"
+metafile = true
+
+[[files]]
+file = "mods/unimixins.pw.toml"
+hash = "204c32630a7e04731893128d323d9eba91dc4e74526c39f70d5c0c87f474ee3b"
+metafile = true
+
+[[files]]
+file = "mods/waila.pw.toml"
+hash = "1ce389a8d9488dd7d37490c1498d10412b7430b18cc0faa28f47afc9cf896b57"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "9e245a84a817c077c5450708327b3e9959cf810004fd9a2735cd575678cd96ab"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "565b2f68688e8675875ba2ad4c989fa08527c2d074be359baeb641632763d41d"
+metafile = true

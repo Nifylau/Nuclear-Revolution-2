@@ -1,0 +1,13 @@
+name = "Euphoria Patches"
+filename = "EuphoriaPatcher-1.9.3-r5.8.1-forge1.7.10.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "4ddc02bbd2b8058fada3a9e7ced9983153c15061"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8177585
+project-id = 915902

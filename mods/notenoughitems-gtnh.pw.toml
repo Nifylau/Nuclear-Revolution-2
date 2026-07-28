@@ -1,0 +1,13 @@
+name = "NotEnoughItems Unofficial 1.7.10"
+filename = "NotEnoughItems-2.8.114-GTNH.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "abe5840795023b4b299b61ba40c0a48b9b6a0094"
+mode = "metadata:curseforge"
+
+[update]
+[update.curseforge]
+file-id = 8414766
+project-id = 358228

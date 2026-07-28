@@ -1,0 +1,13 @@
+name = "Shader fixer"
+filename = "shaderfixer-5.4.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/N50mCZS0/versions/cuPR700Q/shaderfixer-5.4.jar"
+hash-format = "sha1"
+hash = "32999c89a005800290012fcd92d517ef35c1aadf"
+
+[update]
+[update.modrinth]
+mod-id = "N50mCZS0"
+version = "cuPR700Q"
